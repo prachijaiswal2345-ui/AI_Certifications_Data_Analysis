@@ -1,0 +1,77 @@
+﻿id,name,issuer_name,kind,level,status,label,amount,currency,tax,billing,region_note
+aws-certified-ai-business-strategist,AWS Certified AI Business Strategist,Amazon Web Services,exam,,beta,beta,50.0,USD,not-stated,one-off,
+aws-certified-ai-business-strategist,AWS Certified AI Business Strategist,Amazon Web Services,exam,,beta,standard,100.0,USD,not-stated,one-off,
+aws-certified-ai-practitioner,AWS Certified AI Practitioner,Amazon Web Services,exam,foundational,active,standard,100.0,USD,not-stated,one-off,
+aws-certified-ai-practitioner,AWS Certified AI Practitioner,Amazon Web Services,exam,foundational,active,standard,150.0,AUD,not-stated,one-off,Countries that use the Australian dollar
+aws-certified-generative-ai-developer-professional,AWS Certified Generative AI Developer - Professional,Amazon Web Services,exam,professional,active,standard,300.0,USD,not-stated,one-off,
+aws-certified-generative-ai-developer-professional,AWS Certified Generative AI Developer - Professional,Amazon Web Services,exam,professional,active,standard,449.0,AUD,not-stated,one-off,Countries that use the Australian dollar
+aws-certified-machine-learning-engineer-associate,AWS Certified Machine Learning Engineer - Associate,Amazon Web Services,exam,associate,transitioning,standard,150.0,USD,not-stated,one-off,
+aws-certified-machine-learning-engineer-associate,AWS Certified Machine Learning Engineer - Associate,Amazon Web Services,exam,associate,transitioning,beta,75.0,USD,not-stated,one-off,
+aws-certified-machine-learning-engineer-associate,AWS Certified Machine Learning Engineer - Associate,Amazon Web Services,exam,associate,transitioning,standard,224.0,AUD,not-stated,one-off,Countries that use the Australian dollar
+aws-certified-machine-learning-specialty,AWS Certified Machine Learning - Specialty,Amazon Web Services,exam,specialty,retired,standard,300.0,USD,not-stated,one-off,
+aws-databases-for-agentic-ai-demonstrated,AWS Databases for Agentic AI Demonstrated,Amazon Web Services,microcredential,,active,standard,0.0,,not-stated,one-off,
+aws-securing-agent-identities-demonstrated,AWS Securing Agent Identities Demonstrated,Amazon Web Services,microcredential,,active,standard,0.0,,not-stated,one-off,
+certnexus-certified-artificial-intelligence-practitioner-caip,Certified Artificial Intelligence Practitioner,CertNexus,exam,,active,standard,367.5,USD,not-stated,one-off,
+cisco-ai-business-practitioner,Cisco AI Business Practitioner,Cisco,microcredential,,active,standard,0.0,,not-stated,one-off,
+cisco-ai-technical-practitioner,Cisco AI Technical Practitioner,Cisco,exam,,active,standard,150.0,USD,not-stated,one-off,
+comptia-secai-plus,CompTIA SecAI+,CompTIA,exam,,active,standard,298.0,USD,not-stated,one-off,US store
+databricks-ai-agent-fundamentals,AI Agent Fundamentals,Databricks,microcredential,,active,standard,0.0,,not-stated,one-off,
+databricks-context-engineer-associate,Databricks Certified Context Engineer Associate,Databricks,exam,associate,active,standard,200.0,USD,not-stated,one-off,
+databricks-generative-ai-engineer-associate,Databricks Certified Generative AI Engineer Associate,Databricks,exam,associate,active,standard,200.0,USD,not-stated,one-off,
+databricks-generative-ai-fundamentals,Generative AI Fundamentals,Databricks,microcredential,,active,standard,0.0,,not-stated,one-off,
+databricks-machine-learning-associate,Databricks Certified Machine Learning Associate,Databricks,exam,associate,active,standard,200.0,USD,not-stated,one-off,
+databricks-machine-learning-professional,Databricks Certified Machine Learning Professional,Databricks,exam,professional,active,standard,200.0,USD,not-stated,one-off,
+giac-gaips,GIAC AI Platform Security,GIAC,exam,,active,standard,999.0,USD,plus-tax,one-off,
+giac-gaips,GIAC AI Platform Security,GIAC,exam,,active,retake,899.0,USD,plus-tax,one-off,
+giac-goaa,GIAC Offensive AI Analyst,GIAC,exam,,active,standard,999.0,USD,plus-tax,one-off,
+giac-goaa,GIAC Offensive AI Analyst,GIAC,exam,,active,retake,899.0,USD,plus-tax,one-off,
+github-copilot-gh-300,GitHub Copilot,GitHub,exam,,active,standard,99.0,USD,not-stated,one-off,Price based on the country or region in which the exam is proctored.
+google-ai-essentials,Google AI Essentials,Google,course-certificate,,active,subscription,49.0,,not-stated,monthly,In the U.S. and Canada. Prices may vary in other countries.
+google-ai-professional-certificate,Google AI Professional Certificate,Google,course-certificate,,active,subscription,49.0,,not-stated,monthly,In the U.S. and Canada. Prices may vary in other countries.
+google-cloud-generative-ai-leader,Generative AI Leader,Google Cloud,exam,,active,standard,99.0,,plus-tax,one-off,
+google-cloud-professional-agentic-architect,Professional Agentic Architect,Google Cloud,exam,professional,announced,beta,120.0,USD,plus-tax,one-off,
+google-cloud-professional-agentic-architect,Professional Agentic Architect,Google Cloud,exam,professional,announced,standard,200.0,USD,plus-tax,one-off,
+google-cloud-professional-machine-learning-engineer,Professional Machine Learning Engineer,Google Cloud,exam,professional,active,standard,200.0,,plus-tax,one-off,
+google-gemini-certified-educator,Gemini Certified Educator,Google for Education,exam,,active,standard,0.0,,not-stated,one-off,
+google-gemini-certified-faculty,Gemini Certified Faculty,Google for Education,exam,,active,standard,0.0,,not-stated,one-off,
+google-gemini-certified-student,Gemini Certified Student,Google for Education,exam,,active,standard,0.0,,not-stated,one-off,
+google-generative-ai-for-educators,Generative AI for Educators with Gemini,Google,course-certificate,,active,standard,0.0,,not-stated,one-off,
+google-prompting-essentials,Google Prompting Essentials,Google,course-certificate,,active,subscription,49.0,,not-stated,monthly,In the U.S. and Canada. Prices may vary in other countries.
+iapp-aigp,Artificial Intelligence Governance Professional,IAPP,exam,,active,member,649.0,USD,not-stated,one-off,
+iapp-aigp,Artificial Intelligence Governance Professional,IAPP,exam,,active,non-member,799.0,USD,not-stated,one-off,
+ibm-certified-watsonx-generative-ai-engineer-associate,IBM Certified watsonx Generative AI Engineer - Associate,IBM,exam,associate,active,standard,200.0,USD,not-stated,one-off,United States
+isaca-aaia,ISACA Advanced in AI Audit,ISACA,exam,,active,member,459.0,USD,not-stated,one-off,
+isaca-aaia,ISACA Advanced in AI Audit,ISACA,exam,,active,non-member,599.0,USD,not-stated,one-off,
+isaca-aair,ISACA Advanced in AI Risk,ISACA,exam,,active,member,459.0,USD,not-stated,one-off,
+isaca-aair,ISACA Advanced in AI Risk,ISACA,exam,,active,non-member,599.0,USD,not-stated,one-off,
+isaca-aaism,ISACA Advanced in AI Security Management,ISACA,exam,,active,member,459.0,USD,not-stated,one-off,
+isaca-aaism,ISACA Advanced in AI Security Management,ISACA,exam,,active,non-member,599.0,USD,not-stated,one-off,
+isaca-ai-fundamentals-certificate,Artificial Intelligence Fundamentals Certificate,ISACA,exam,,active,member,120.0,USD,not-stated,one-off,
+isaca-ai-fundamentals-certificate,Artificial Intelligence Fundamentals Certificate,ISACA,exam,,active,non-member,144.0,USD,not-stated,one-off,
+langchain-certified-agent-engineer,LangChain Certified Agent Engineer,LangChain,exam,,active,standard,99.0,USD,not-stated,one-off,
+microsoft-agentic-ai-business-solutions-architect-expert-ab-100,Microsoft Certified: Agentic AI Business Solutions Architect Expert,Microsoft,exam,expert,active,standard,165.0,USD,plus-tax,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-ai-agent-builder-associate,Microsoft Certified: AI Agent Builder Associate,Microsoft,exam,associate,active,standard,165.0,USD,not-stated,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-ai-business-professional-ab-730,Microsoft Certified: AI Business Professional,Microsoft,exam,,active,standard,99.0,USD,not-stated,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-ai-transformation-leader,Microsoft Certified: AI Transformation Leader,Microsoft,exam,,active,standard,99.0,USD,not-stated,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-azure-ai-apps-and-agents-developer-associate-ai-103,Microsoft Certified: Azure AI Apps and Agents Developer Associate,Microsoft,exam,associate,active,standard,165.0,USD,not-stated,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-azure-ai-fundamentals-ai-901,Microsoft Certified: Azure AI Fundamentals,Microsoft,exam,foundational,active,standard,99.0,USD,plus-tax,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-cloud-and-ai-security-engineer-associate-sc-500,Microsoft Certified: Cloud and AI Security Engineer Associate,Microsoft,exam,associate,active,standard,165.0,USD,not-stated,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-copilot-and-agent-administration-fundamentals-ab-900,Microsoft 365 Certified: Copilot and Agent Administration Fundamentals,Microsoft,exam,foundational,active,standard,99.0,USD,not-stated,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-dynamics-365-contact-center-ai-engineer-associate-ab-250,Microsoft Certified: Dynamics 365 Contact Center AI Engineer Associate,Microsoft,exam,associate,active,standard,165.0,USD,not-stated,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-dynamics-365-sales-ai-consultant-associate-ab-210,Microsoft Certified: Dynamics 365 Sales AI Consultant Associate,Microsoft,exam,associate,beta,standard,165.0,USD,not-stated,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-machine-learning-operations-engineer-associate-ai-300,Microsoft Certified: Machine Learning Operations Engineer Associate,Microsoft,exam,associate,active,standard,165.0,USD,not-stated,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-multi-agent-ai-solutions-expert-ai-500,Microsoft Certified: Multi-Agent AI Solutions Expert,Microsoft,exam,expert,active,standard,165.0,USD,plus-tax,one-off,Price based on the country or region in which the exam is proctored.
+microsoft-sql-ai-developer-associate-dp-800,Microsoft Certified: SQL AI Developer Associate,Microsoft,exam,associate,active,standard,165.0,USD,not-stated,one-off,Price based on the country or region in which the exam is proctored.
+nvidia-agentic-ai-professional,NVIDIA-Certified Professional Agentic AI,NVIDIA,exam,professional,announced,standard,200.0,USD,not-stated,one-off,
+nvidia-ai-infrastructure-operations-associate,NVIDIA-Certified Associate AI Infrastructure and Operations,NVIDIA,exam,associate,active,standard,125.0,USD,not-stated,one-off,
+nvidia-generative-ai-llm-associate,NVIDIA-Certified Associate Generative AI LLM,NVIDIA,exam,associate,active,standard,125.0,USD,not-stated,one-off,
+oracle-agentic-ai-foundations-associate,Oracle Agentic AI Foundations Associate,Oracle,exam,foundational,active,standard,0.0,,not-stated,one-off,
+pmi-cpmai,PMI Certified Professional in Managing AI (PMI-CPMAI),Project Management Institute,exam,,active,member,699.0,,not-stated,one-off,Exam prep course and certification bundle
+pmi-cpmai,PMI Certified Professional in Managing AI (PMI-CPMAI),Project Management Institute,exam,,active,non-member,899.0,,not-stated,one-off,Exam prep course and certification bundle
+salesforce-agentforce-specialist,Salesforce Certified Agentforce Specialist,Salesforce,exam,,active,standard,200.0,USD,plus-tax,one-off,
+salesforce-agentforce-specialist,Salesforce Certified Agentforce Specialist,Salesforce,exam,,active,standard,30000.0,JPY,plus-tax,one-off,
+salesforce-agentforce-specialist,Salesforce Certified Agentforce Specialist,Salesforce,exam,,active,retake,100.0,USD,plus-tax,one-off,
+salesforce-agentforce-specialist,Salesforce Certified Agentforce Specialist,Salesforce,exam,,active,retake,15000.0,JPY,plus-tax,one-off,
+uipath-agentic-automation-associate,Agentic Automation Associate,UiPath,exam,associate,active,standard,150.0,USD,plus-tax,one-off,
+uipath-agentic-automation-builder-professional,Agentic Automation Builder Professional,UiPath,exam,professional,active,standard,300.0,USD,plus-tax,one-off,
+uipath-agentic-automation-professional,Agentic Automation Professional,UiPath,exam,professional,active,standard,300.0,USD,plus-tax,one-off,
